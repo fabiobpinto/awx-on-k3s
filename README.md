@@ -35,6 +35,8 @@ An example implementation of AWX on single node K3s using AWX Operator, with eas
   - AWX 24.6.1
   - PostgreSQL 15
 
+## TESTE de FORK
+
 ## 📝 References
 
 - [K3s - Lightweight Kubernetes](https://docs.k3s.io/)
